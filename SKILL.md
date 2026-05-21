@@ -13,6 +13,8 @@ A unified development workflow that orchestrates three best-in-class skill sets:
 | **frontend-design** | Anthropic | Aesthetic quality guidelines (typography, color, motion, spatial composition) |
 | **Matt Pocock Skills** | mattpocock/skills | Engineering workflow (grill → PRD → prototype → TDD → diagnose → architect) |
 
+> **Routing policy**: Before loading any skill, check `~/.workbuddy/skills/SKILLS_INDEX.md` — the single source of truth for all 172 skills across 10 categories. This skill is the DEFAULT entry point for build/create/develop requests; the index tells you which skills exist and what they do.
+
 ---
 
 ## 0. Dependency Check (REQUIRED — Run First)
